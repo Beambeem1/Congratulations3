@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ยินดีด้วยนะจ้าว 🌹</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ซองจดหมาย -->
+  <div class="intro" id="intro">
+    <div class="letter" onclick="openLetter()">💌</div>
+    <div class="open-text">แตะเพื่อเปิดจดหมาย</div>
+  </div>
+
+  <!-- เว็บหลัก -->
+  <div class="page" id="page">
+
+    <div class="hero">
+      
+      </div><div class="hearts-top">🌹🌸🌹</div>
+      
+      <div class="congrat-label">Congratulations</div>
+      <div class="divider">
+        <div class="divider-line"></div>
+        <div class="divider-icon">🌸</div>
+        <div class="divider-line"></div>
+      </div>
+      <div class="main-title"><span>❤️</span>ยินดีด้วยนะ<span>❤️</span></div>
+      <div class="subtitle-name" id="name-display">จ้าว</div>
+      <div class="univ-badge">
+        <i class="ti ti-school" aria-hidden="true"></i>
+        <span id="univ-display">จุฬาลงกรณ์มหาวิทยาลัย</span>
+      </div>
+    </div>
+    <div class="divider">
+      <div class="divider-line"></div>
+      <div class="divider-icon">🌸</div>
+      <div class="divider-line"></div>
+    </div>
+
+    <div class="message-card">
+      <p class="message-text" id="msg-text">
+        " หนูเก่งมากเลยนะ ภูมิใจในตัวหนูมากๆ เลย<br>
+        ทุกความพยายามที่ผ่านมามันคุ้มค่าแล้ว<br>
+        รักหนูที่สุดเลย 🌹 "
+      </p>
+    </div>
+    <div class="divider">
+      <div class="divider-line"></div>
+      <div class="divider-icon">🌸</div>
+      <div class="divider-line"></div>
+    </div>
+
+    <div class="photo-section">
+      <div class="photo-grid" id="photo-grid"></div>
+    </div>
+    <div class="photo-slider">
+    <div class="frame">
+   <div class="photo-track">
+    <img src="รูปคู่1.jpg">
+    <img src="รูปคู่2.jpg">
+    <img src="รูปคู่3.jpg">
+    <img src="รูปคู่1.jpg">
+    <img src="รูปคู่2.jpg">
+    <img src="รูปคู่3.jpg">
+    </div>
+  </div>
+</div>
+
+  <div class="divider">
+      <div class="divider-line"></div>
+      <div class="divider-icon">🌸</div>
+      <div class="divider-line"></div>
+  </div>
+    <!-- จานเพลง -->
+    <div class="music-player">
+      <div class="music-disc" id="disc" onclick="playMusic()">
+        <div class="ring ring1"></div>
+        <div class="ring ring2"></div>
+        <div class="ring ring3"></div>
+        <div class="ring ring4"></div>
+        <i class="ti ti-music" style="font-size:20vh; color:white;" aria-hidden="true"></i>
+      </div>
+    </div>
+
+    <div class="from-tag">จาก <strong>บีม</strong> ด้วยความรัก 💕</div>
+    <button class="fireworks-btn" onclick="launchFireworks()">🎉 ฉลองด้วยกัน!</button>
+
+  </div>
+
+  <canvas id="fw-canvas" class="canvas-overlay"></canvas>
+  <audio id="player" loop>
+    <source src="เพลงรัก.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
